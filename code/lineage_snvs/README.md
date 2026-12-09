@@ -56,4 +56,5 @@ python3 detect_clade_barcode.py --barcode cacn_ST1A_161_sites_sig.csv --bam-dir 
 This script will output two files:
 * ...per_sample_summary.tsv - sample level summary
 * ...per_site_calls.tsv - allele frequencies by SNV site
-* 
+
+The site-level calls were used to generate the allele frequency plots in the manuscript.
